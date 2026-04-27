@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini IMDb</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="imdb logo.png" alt="Site Logo" class="logo" />
+    <nav>
+      <ul>
+        <li><a href="#" id="homeLink">Home</a></li>
+        <li><a href="#" id="topMoviesLink">Top Movies</a></li>
+        <li>
+          <a href="#" id="genresLink">Genres</a>
+          <select id="genreSelect" class="shown">
+            <option value="all">All</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Action">Action</option>
+            <option value="Crime">Crime</option>
+          </select>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search movies..." />
+    <button id="searchButton">Search</button>
+  </section>
+
+  <main id="movieList"></main>
+
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="closePopup">&times;</span>
+      <img id="popupPoster" alt="Movie Poster" />
+      <h2 id="popupTitle"></h2>
+      <p><strong>Year:</strong> <span id="popupYear"></span></p>
+      <p><strong>Genre:</strong> <span id="popupGenre"></span></p>
+      <p><strong>Rating:</strong> <span id="popupRating"></span></p>
+      <p><strong>Actors:</strong></p>
+      <ul id="popupActors"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>Contact us: info@miniimdb.com</p>
+    <p>Follow us: <a href="#">Facebook</a> | <a href="#">Twitter</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
